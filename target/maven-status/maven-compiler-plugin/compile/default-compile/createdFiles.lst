@@ -1,0 +1,12 @@
+com\exemplo\cinema\core\domain\Analise.class
+com\exemplo\cinema\core\repository\AnaliseRepository.class
+com\exemplo\cinema\core\service\CalculoAvaliacao.class
+com\exemplo\cinema\core\service\FilmeService.class
+com\exemplo\cinema\core\domain\Filme.class
+com\exemplo\cinema\core\service\AnaliseService.class
+com\exemplo\cinema\core\repository\inmem\InMemoryFilmeRepository.class
+com\exemplo\cinema\core\repository\FilmeRepository.class
+com\exemplo\cinema\core\repository\inmem\InMemoryAnaliseRepository.class
+com\exemplo\cinema\core\validation\AnaliseValidator.class
+com\exemplo\cinema\core\validation\FilmeValidator.class
+com\exemplo\cinema\core\App.class
